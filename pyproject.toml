@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uuidgen-cli"
+version = "1.0.0"
+description = "Generate UUIDs (v1 or v4) from the command line, with no dependencies."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "All Rights Reserved" }
+authors = [{ name = "sidcore-dev" }]
+keywords = ["uuid", "guid", "cli", "devtools"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: Other/Proprietary License",
+    "Environment :: Console",
+    "Topic :: Software Development :: Build Tools",
+]
+
+[project.scripts]
+uuidgen-cli = "uuidgen_cli.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
